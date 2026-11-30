@@ -6,7 +6,7 @@ function Tarjeta () {
   this.scaleX = 1;
   this.scaleY = 1;
   this.pelota = new Image();
-  this.pelota.src = "tarjeta-texto.png";
+  this.pelota.src = "tarjeta-texto-v.png";
   this.radius = this.pelota.width / 2;
 }
 
